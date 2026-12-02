@@ -18,5 +18,8 @@
     <ClCompile Include="..\..\..\26110123_LeAnhKhoa_1DArrays.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Khoa.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
